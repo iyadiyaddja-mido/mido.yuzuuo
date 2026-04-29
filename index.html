@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>yuzu cyberpunk</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+<canvas id="matrix"></canvas>
+<div class="scanline"></div>
+<div class="grid"></div>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <div class="chat">
+        <p><span>maki:</span> ya think yuzu is outside</p>
+        <p><span>yuzu:</span> yesss....</p>
+        <p><span>mono:</span> coffe.?</p>
+        <p><span>yifu:</span> take care</p>
+    </div>
+</div>
+
+<!-- WEATHER -->
+<div class="weather">
+    <p>jp-weather</p>
+    <p>rain 🌧</p>
+    <p id="time"></p>
+    <video 
+    width="200"
+     height="150"
+     autoplay 
+    loop
+     muted
+     playsinline>
+     <source src="photo/angle.mp4" type="video/mp4">
+    </video>
+</div>
+
+<div class="container">
+
+    <!-- NAV -->
+    <div class="nav">
+        <div class="logo">@mido.yuzo.page</div>
+        <div class="links">
+            <span>>ABOUT</span>
+            <span>>SKILLS</span>
+            <span>>STUFF</span>
+            <span>>ANIME</span>
+            <span>>DRONE</span>
+            <span>>LINKS</span>
+        </div>
+    </div>
+
+    <!-- PROFILE -->
+    <div class="profile">
+        <img src="photo/mido.jpg.jfif" class="avatar">
+        <div class="text">
+            <h1 class="glitch">yuzu</h1>
+            <div class="status">// surviving</div>
+            <p>
+                heyyy, im yuzu C-Sec And Automation Nerd. i do also editing valo, anime.
+                i suffer from sever asthma and life been hard but i never gave up my dreams
+                and what i love. and you should too!/ ALG
+            </p>
+        </div>
+    </div>
+
+    <!-- INFO -->
+    <div class="info-box">
+        <div>LOCATION: lc.In Algerien</div>
+        <div>AGE: 15</div>
+        <div>PRONOUNS: he/him</div>
+        <div>ROLE: student / freelance</div>
+        <div>STATUS: currently surviving</div>
+        <div>HANDLE: @rootkitten</div>
+    </div>
+
+    <!-- TAGS -->
+    <div class="tags">
+        <span>CAFFE GIRL</span>
+        <span>ARCH USER</span>
+        <span>STAY WEIRD</span>
+        <span>PIXEL LIFE</span>
+        <span>DELULU</span>
+        <span>BUG HUNTER</span>
+        <span>JP DREAMER</span>
+        <span>I like her (R)</span>
+    </div>
+
+    <!-- PLAYER -->
+    <div class="player">
+        <p>Now Playing: Worship - cottontail</p>
+        <audio id="audio">
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+        </audio>
+        <button onclick="toggleMusic()">PLAY</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
